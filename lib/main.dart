@@ -176,7 +176,7 @@ class AppHomeState extends State<AppHome> {
                                       // XXX
                                       color = Colors.grey[800]!;
                                     } else if (!_stack.appendNew) {
-                                      color = Colors.orangeAccent;
+                                      color = Colors.orange[100];
                                     }
                                   }
                                   return StackItemWidget(
